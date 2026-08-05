@@ -39,7 +39,7 @@ The analysis moves through four stages: data cleaning and EDA in Python, predict
 
 ## Key Findings
 
-```
+
 hospital-readmission-risk-analysis/
 ├── README.md
 ├── data/
@@ -54,7 +54,7 @@ hospital-readmission-risk-analysis/
 └── reports/
     ├── Hospital_Readmission_Risk_Analysis_Report.pdf
     └── Hospital_Readmission_Risk_Analysis.pptx
-```
+
 ---
 
 ## Model Performance
