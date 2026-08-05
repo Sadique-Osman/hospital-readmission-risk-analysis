@@ -39,7 +39,11 @@ The analysis moves through four stages: data cleaning and EDA in Python, predict
 
 ## Key Findings
 
-## Repo Structure
+---
+
+## Repository Structure
+
+---
 
 ```
 hospital-readmission-risk-analysis/
