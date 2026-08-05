@@ -79,7 +79,7 @@ An interactive Power BI dashboard, **"Hospital Readmission Risk Analysis,"** bri
 - Readmission Rate: Age Group × Diagnosis (conditional-formatted heatmap)
 - Region / Insurance / Season slicers
 
-![Uploading Hospital Dashboard.png…](<img width="894" height="503" alt="Hospital Dashboard" src="https://github.com/user-attachments/assets/57d981de-cb75-411c-984f-974208269e3a" />)
+<img width="894" height="503" alt="Hospital Dashboard" src="https://github.com/user-attachments/assets/08b3e6a6-95ce-4ce0-8fef-fee41aa88ea4" />
 
 
 
