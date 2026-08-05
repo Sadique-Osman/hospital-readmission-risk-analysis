@@ -39,14 +39,22 @@ The analysis moves through four stages: data cleaning and EDA in Python, predict
 
 ## Key Findings
 
-| Finding | Detail |
-|---|---|
-| **Age is the #1 risk driver** | Readmission rate climbs from 38.75% (ages 18-29) to 96.64% (ages 75+) — correlation of 0.71 with risk score |
-| **Insurance type reflects age skew** | Medicare patients average 0.956 risk score vs. 0.673 for Private insurance |
-| **Longest stays** | Sepsis (10.76 days), Heart Failure (9.75), and Stroke (9.74) carry the highest resource burden |
-| **Follow-up visits alone don't predict risk** | No clear correlation between visit count and readmission — clinical risk factors matter more than contact frequency |
-| **Highest-risk segment** | Patients 75+ with Heart Failure — 100% readmission rate in this dataset |
-
+```
+hospital-readmission-risk-analysis/
+├── README.md
+├── data/
+│   └── hospital_readmission_dataset.csv
+├── notebooks/
+│   └── hospital_readmission_analysis.ipynb
+├── sql/
+│   └── hospital_readmission_queries.sql
+├── dashboard/
+│   ├── Hospital_Readmission_Dashboard.pbix
+│   └── dashboard_screenshot.png
+└── reports/
+    ├── Hospital_Readmission_Risk_Analysis_Report.pdf
+    └── Hospital_Readmission_Risk_Analysis.pptx
+```
 ---
 
 ## Model Performance
